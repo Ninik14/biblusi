@@ -20,9 +20,12 @@ header{
 .left-header{
     background-color: transparent;
     display: flex;
+
 }
 .left-header img{
-      mix-blend-mode: multiply;
+    mix-blend-mode: multiply;
+    width:500px;
+    height:300px;
 
 }
 .right-header{
@@ -92,4 +95,29 @@ nav a:hover{
 @font-face {
     font-family: 'Normal';
     src: url('fonts/normal.ttf') format('truetype');
+}
+@media (max-width:768px) {
+    .header{
+        flex-direction: column;
+    }
+    .left-header{
+        justify-content: center;
+        align-items: center;
+    }
+    .right-header{
+        align-items: center;
+        justify-content: center;
+        padding-bottom: 20px;
+    }
+    nav{
+        flex-direction: column;
+        gap:10px;
+    }
+    nav a{
+        text-align: center;
+    }
+    nav span{
+        text-align: center;
+    }
+
 }
