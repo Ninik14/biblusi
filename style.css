@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+}
+
+header{
+    padding:30px;
+    background:linear-gradient(rgb(184, 211, 231),rgb(255, 255, 255) );
+
+}
+.header{
+    display: flex;
+    gap:0px;
+    justify-content: space-around;
+    width:100%;
+    border:2px solid white;
+    
+}
+.left-header{
+    background-color: transparent;
+    display: flex;
+}
+.left-header img{
+      mix-blend-mode: multiply;
+
+}
+.right-header{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap:20px;
+}
+.biblus-logo{
+    font-family: 'Biblusi',sans-serif;
+    font-size:30px;
+    letter-spacing: 10px;
+    color:rgb(32, 63, 137);
+    font-style:italic;
+}
+.search-bar{
+    width:400px;
+}
+.search-bar input{
+    padding:7px;
+    width: 100%;
+
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    margin:20px;
+}
+nav a{
+    text-decoration: none;
+    color:rgb(32, 63, 137);
+    border: 3px solid white;
+    border-radius: 12px;
+    padding: 10px;
+    font-family: normal;
+}
+
+nav span{
+    color:rgb(32, 63, 137);
+    border: 2px solid white;
+    border-radius: 12px;
+    padding: 10px 12px 10px 12px;
+}
+nav span:hover{
+    cursor: pointer;
+    color:rgb(99, 120, 155);
+    border: 1px solid rgb(99, 120, 155);
+}
+nav a:hover{
+    cursor: pointer;
+    border: 1px solid rgb(99, 120, 155);
+}
+.sale{
+    color:rgb(166, 44, 44);
+    border:1px solid rgb(166, 44, 44);
+}
+.sale:hover{
+    border-color:rgba(166, 44, 44, 0.679);
+    color:rgba(166, 44, 44, 0.679);
+
+}
+
+@font-face {
+    font-family: 'Biblusi';
+    src: url('fonts/biblusi_font.ttf') format('truetype');
+}
+@font-face {
+    font-family: 'Normal';
+    src: url('fonts/normal.ttf') format('truetype');
+}
