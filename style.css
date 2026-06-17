@@ -69,11 +69,13 @@ nav span{
     border: 2px solid white;
     border-radius: 12px;
     padding: 10px 12px 10px 12px;
+    transition: transform 0.5s ease;
 }
 nav span:hover{
     cursor: pointer;
     color:rgb(99, 120, 155);
-    border: 1px solid rgb(99, 120, 155);
+    border: 2px solid rgb(99, 120, 155);
+    transform: translateY(-3px);
 }
 nav a:hover{
     cursor: pointer;
