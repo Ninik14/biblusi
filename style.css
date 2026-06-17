@@ -57,10 +57,11 @@ nav{
 nav a{
     text-decoration: none;
     color:rgb(32, 63, 137);
-    border: 3px solid white;
+    border: 2px solid white;
     border-radius: 12px;
     padding: 10px;
     font-family: normal;
+    transition: transform 0.5s ease;
 }
 
 nav span{
@@ -76,11 +77,12 @@ nav span:hover{
 }
 nav a:hover{
     cursor: pointer;
-    border: 1px solid rgb(99, 120, 155);
+    border: 2px solid rgb(99, 120, 155);
+    transform: translateY(-3px);
 }
 .sale{
     color:rgb(166, 44, 44);
-    border:1px solid rgb(166, 44, 44);
+    border:2px solid rgb(166, 44, 44);
 }
 .sale:hover{
     border-color:rgba(166, 44, 44, 0.679);
