@@ -3,6 +3,14 @@
     box-sizing: border-box;
     padding: 0;
 }
+@font-face {
+    font-family: 'Biblusi';
+    src: url('fonts/biblusi_font.ttf') format('truetype');
+}
+@font-face {
+    font-family: 'Normal';
+    src: url('fonts/normal.ttf') format('truetype');
+}
 
 header{
     padding:30px;
@@ -91,41 +99,6 @@ nav a:hover{
     color:rgba(166, 44, 44, 0.679);
 
 }
-
-@font-face {
-    font-family: 'Biblusi';
-    src: url('fonts/biblusi_font.ttf') format('truetype');
-}
-@font-face {
-    font-family: 'Normal';
-    src: url('fonts/normal.ttf') format('truetype');
-}
-@media (max-width:768px) {
-    .header{
-        flex-direction: column;
-    }
-    .left-header{
-        justify-content: center;
-        align-items: center;
-    }
-    .right-header{
-        align-items: center;
-        justify-content: center;
-        padding-bottom: 22px;
-    }
-    nav{
-        flex-direction: column;
-        gap:10px;
-    }
-    nav a{
-        text-align: center;
-    }
-    nav span{
-        text-align: center;
-    }
-
-}
-
 body {
     background-color: #f5f5f5; 
     font-family: "Normal" ,sans-serif;
@@ -198,28 +171,6 @@ body {
     width:300px;
 }
 
-@media (max-width: 768px) {
-
-    .categories {
-        flex-direction: column;
-        align-items: center;
-    }
-    .sub-box {
-        flex-direction: column;
-    }
-    .left-header img{
-        width:400px;
-        align-self: center;
-    }
-    .box1,
-    .box2,
-    .box3 {
-        width: 90%;
-    }
-    .box1, .box3{
-        flex-direction:row-reverse;
-    }
-}
 .banner>img{
     max-width:100%;
 }
@@ -332,6 +283,7 @@ section{
 .bestseller-btns button:hover{
     background-color:rgb(152, 151, 151);
     transition-duration: 0.3s;
+    border-color:rgb(152, 151, 151);
     cursor: pointer;
 }
 .man-reading{
@@ -370,45 +322,6 @@ section{
 }
 .price-and-cart-btn>h4{
     color:rgb(1, 1, 101)
-}
-@media (max-width: 768px) {
-    .bestsellers {
-        flex-direction: column;
-        padding: 20px;
-        padding-bottom: 60px;
-    }
-    .best-left {
-        max-width: 100%;
-        padding: 10px;
-    }
-    .bestseller-btns {
-        margin-bottom: 20px;
-    }
-    .books {
-        flex-direction: column;
-        width: 100%;
-        gap: 16px;
-    }
-    .book1, .book2, .book3 {
-        flex-direction: row;
-        width: 100%;
-        border: none;
-        border-radius: 8px;
-        background: white;
-    }
-    .book1>img, .book2>img, .book3>img {
-        width: 130px;
-        height: 185px;
-        object-fit: cover;
-        flex-shrink: 0;
-    }
-    .sub-txt {
-        flex: 1;
-        justify-content: space-between;
-    }
-    .man-reading {
-        display: none;
-    }
 }
 .offers{
     max-width: 100%;
@@ -458,32 +371,4 @@ section{
 .offers-txt{
     letter-spacing: 1.3px;
     font-size:19px;
-}
-
-@media (max-width: 768px) {
-    .offers {
-        padding: 20px;
-        align-items: center;
-        justify-content: center;
-        
-    }
-    .offers-top {
-        flex-direction: row;
-        align-items: center;
-        justify-content: center;
-        gap: 35px;
-    }
-    .offers-btm {
-        justify-content: center;
-        gap: 75px;
-
-    }
-    .offers-btm img {
-        align-items: center;
-        width: 200px;
-        margin-top: 40px;
-    }
-    .offer-img4, .offer-img3{
-        display: none;
-    }
 }

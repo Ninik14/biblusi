@@ -1,0 +1,329 @@
+@media (min-width: 768px) and (max-width: 1199px) {
+    .header {
+        flex-direction: row;
+        align-items: center;
+    }
+ 
+    .left-header img {
+        width: 360px;
+        height: 200px;
+    }
+ 
+    .right-header {
+        align-items: center;
+    }
+ 
+    .search-bar {
+        width: 100%;
+        max-width: 480px;
+        margin-bottom: 20px;
+    }
+ 
+    nav {
+        flex-wrap: wrap;
+        gap: 8px;
+        justify-content: center;
+    }
+ 
+    nav a, nav span {
+        font-size: 14px;
+        padding: 8px 10px;
+    }
+ 
+    .box1, .box2, .box3 {
+        width: 90%;
+
+    }
+ 
+    .box1, .box3 {
+        flex-direction: row-reverse;
+        justify-content: space-evenly;
+        max-width: 90%;
+    }
+ 
+    .box3 > .box-img > img {
+        width: 180px;
+    }
+ 
+    .sub-box-top-1, .sub-box-top-2,
+    .sub-box-bottom-1, .sub-box-bottom-2 {
+        min-width: 200px;
+    }
+ 
+    .bestsellers {
+        flex-direction: column;
+        padding: 24px 24px 60px;
+    }
+ 
+    .best-left {
+        max-width: 100%;
+        padding: 0 0 20px;
+    }
+ 
+    .bestseller-btns {
+        margin-bottom: 20px;
+
+    }
+ 
+    .books {
+        width: 100%;
+        gap: 16px;
+        justify-content: flex-start;
+    }
+    
+ 
+    .book1, .book2, .book3 {
+        flex-direction: row;
+        border: none;
+        border-radius: 8px;
+        background: white;
+        width: 100%;
+    }
+ 
+    .book1 > img, .book2 > img, .book3 > img {
+        width: 130px;
+        height: 185px;
+        object-fit: cover;
+        flex-shrink: 0;
+        border-radius: 8px;
+    }
+ 
+    .sub-txt {
+        flex: 1;
+        justify-content: space-between;
+        border-radius: 8px;
+    }
+ 
+    .man-reading {
+        display: none;
+    }
+    
+    .offers-top {
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+ 
+    .offers-btm {
+        gap: 20px;
+        justify-content: space-evenly;
+    }
+ 
+    .offers-btm img {
+        width: 150px;
+    }
+    
+
+    
+}
+ 
+ 
+@media (max-width: 767px) {
+    header {
+        padding: 16px;
+    }
+ 
+    .header {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+ 
+    .left-header {
+        justify-content: center;
+    }
+ 
+    .left-header img {
+        width: 260px;
+        height: auto;
+    }
+ 
+    .right-header {
+        align-items: center;
+        width: 100%;
+        padding-bottom: 12px;
+    }
+ 
+    .biblus-logo {
+        font-size: 22px;
+        letter-spacing: 6px;
+    }
+ 
+    .search-bar {
+        width: 90%;
+    }
+ 
+    nav {
+        flex-direction: column;
+        gap: 8px;
+        margin: 12px 0 0;
+    }
+ 
+    nav a, nav span {
+        text-align: center;
+        font-size: 14px;
+    }
+    .delete{
+    display: none;
+    }
+    .categories {
+        flex-direction: column;
+        align-items: center;
+    }
+ 
+    .box1, .box2, .box3 {
+        width: 90%;
+    }
+ 
+    .box1, .box3 {
+        flex-direction: row-reverse;
+        gap: 16px;
+    }
+ 
+    .box3 > .box-img > img {
+        width: 120px;
+    }
+ 
+    .sub-box {
+        flex-direction: column;
+    }
+ 
+    .banner > .banner-btn1,
+    .banner > .banner-btn2,
+    .banner > .banner-btn3 {
+        bottom: 10px;
+        border-width: 6px;
+    }
+ 
+    .banner > .banner-btn1 { left: 10px; }
+    .banner > .banner-btn2 { left: 42px; }
+    .banner > .banner-btn3 { left: 74px; }
+ 
+    .bestsellers {
+        flex-direction: column;
+        padding: 16px 16px 50px;
+    }
+ 
+    .best-left {
+        max-width: 100%;
+        padding: 0 0 16px;
+        
+    }
+ 
+    .bestseller-txt > h2 {
+        font-size: 22px;
+    }
+ 
+    .bestseller-btns {
+        flex-direction: column;
+        gap: 10px;
+        margin-bottom: 16px;
+        
+    }
+
+    .bestseller-btns button{
+        font-weight:bolder;
+    }
+ 
+    .slider-btns {
+        display: flex;
+        gap: 8px;
+        justify-content: space-around;
+        display: none;
+        
+    }           
+ 
+    .books {
+        flex-direction: column;
+        width: 100%;
+        gap: 12px;
+    }
+ 
+    .book1, .book2, .book3 {
+        flex-direction: row;
+        width: 100%;
+        border: none;
+        border-radius: 8px;
+        background: white;
+    }
+ 
+    .book1 > img, .book2 > img, .book3 > img {
+        width: 100px;
+        height: 145px;
+        object-fit: cover;
+        flex-shrink: 0;
+        border-radius: 8px;
+    }
+ 
+    .sub-txt {
+        flex: 1;
+        justify-content: space-between;
+        padding: 8px;
+        border-radius: 8px;
+    }
+ 
+    .titles {
+        font-size: 13px;
+    }
+ 
+    .authors {
+        font-size: 12px;
+    }
+ 
+    .price-and-cart-btn > h4 {
+        font-size: 13px;
+    }
+ 
+    .price-and-cart-btn > button {
+        font-size: 15px;
+        padding: 3px 6px;
+    }
+ 
+    .man-reading {
+        display: none;
+    }
+ 
+    .offers {
+        padding: 16px;
+        margin-top: 30px;
+        margin-right: 0;
+    }
+ 
+    .offers-top {
+        flex-direction: row;
+        gap: 16px;
+    }
+ 
+    .offers-txt {
+        font-size: 16px;
+        color:rgba(29, 24, 128, 0.483);
+        font-weight: bold;
+    }
+ 
+    .offers-btns {
+        gap: 10px;
+    }
+    .offers-btns  button{
+        color:rgb(29, 24, 128);
+        font-weight: bold;
+        border:1.5px solid rgb(29, 24, 128);
+    }
+
+    .offers-btns  button:hover{
+        color:rgba(29, 24, 128, 0.614);
+        border:1.5px solid rgba(29, 24, 128, 0.504);
+    }
+
+    .offers-btm {
+        justify-content: center;
+        gap: 40px;
+    }
+ 
+    .offers-btm img {
+        width: 150px;
+        margin-top: 20px;
+    }
+ 
+    .offer-img2, .offer-img3 {
+        display: none;
+    }
+}
