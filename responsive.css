@@ -162,9 +162,12 @@
         text-align: center;
         font-size: 14px;
     }
+
     .delete{
-    display: none;
+        display: none;
     }
+  
+
     .categories {
         flex-direction: column;
         align-items: center;
@@ -224,12 +227,11 @@
         font-weight:bolder;
     }
  
-    .slider-btns {
+    .bestsellers .slider-btns {
         display: flex;
         gap: 8px;
         justify-content: space-around;
         display: none;
-        
     }           
  
     .books {
@@ -293,22 +295,22 @@
         gap: 16px;
     }
  
-    .offers-txt {
+    .offers .offers-txt {
         font-size: 16px;
         color:rgba(29, 24, 128, 0.483);
         font-weight: bold;
     }
  
-    .offers-btns {
+    .offers .offers-btns {
         gap: 10px;
     }
-    .offers-btns  button{
+    .offers .offers-btns  button{
         color:rgb(29, 24, 128);
         font-weight: bold;
         border:1.5px solid rgb(29, 24, 128);
     }
 
-    .offers-btns  button:hover{
+    .offers .offers-btns  button:hover{
         color:rgba(29, 24, 128, 0.614);
         border:1.5px solid rgba(29, 24, 128, 0.504);
     }
@@ -324,6 +326,101 @@
     }
  
     .offer-img2, .offer-img3 {
+        display: none;
+    }
+
+    .news-section-sec-div > div:nth-last-child(-n+3) {
+        display: none;
+    }
+
+}
+
+@media (max-width:1199px) {
+
+    .offers-btns > button {
+        display: none;
+    }
+    .top-books-div {
+        background-color: grey;
+        margin: 0;
+        padding: 30px;
+        display: block;
+        height: 300px;
+        margin-bottom: 50px;
+    }
+    .top-books-section {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .top-book {
+        display: none;
+    }
+
+    .media-class {
+        display: block;
+    }
+
+    .kupata {
+        width: 120px;
+    }
+
+    .kupata img {
+        transform: translateY(70px);
+    }
+    .media-class.kupata-flex {
+        display: flex;
+        width: auto;
+        gap:40px;
+        
+    }
+    .media-book-decs {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+    }
+
+    .media-book-decs p{
+        color: white;
+        font-size: 15px;
+    }
+
+    .media-book-decs button{
+        background-color: #da953b;
+        border: none;
+        border-radius: 10px;
+        padding: 3px;
+        transition: 0.2s;
+    }
+    .media-book-decs button:hover{
+        background-color: #f2a848;
+    }
+
+    .media-class .shopping-bag {
+        font-size: 20px;
+        color: white;
+    }
+    .media-class .shopping-bag:hover{
+        color: white;
+    }
+    .media-book-decs >div {
+        align-self: flex-end;
+        padding-top:20px;
+    }
+
+    .news-section-sec-div {
+        justify-content: space-around;
+    }
+}
+
+@media (min-width: 901px) and (max-width: 1100px) {
+    .news-section-sec-div > div:nth-last-child(-n+1) {
+        display: none;
+    }
+}
+@media (min-width: 768px) and (max-width: 900px) {
+    .news-section-sec-div > div:nth-last-child(-n+2) {
         display: none;
     }
 }

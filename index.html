@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Biblusi</title>
+    <link rel="icon" type="image/png" href="./src/biblusi.png">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="responsive.css">
@@ -32,7 +33,7 @@
             <a href="#" class="delete">აქსესუარები</a>
             <a href="#" class="delete">სასკოლო</a>
             <a href="#" class="delete">საახალწლო</a>
-            <a href="#">კატეგორიები</a>
+            <a href="#categories" class="show">კატეგორიები</a>
             <a href="#" class="sale">ფასდაკლება</a>
             <span>
                 <i class="fa-solid fa-bag-shopping"></i>
@@ -45,7 +46,7 @@
     </header>
 
     <main>
-    <section class="categories">
+    <section class="categories" id="categories">
         
         <div class="box1">
             <div class="box-img"><img src="src/box-book1.png" ></div>
@@ -173,6 +174,339 @@
             </div>
         </div>
     </section>
+
+
+
+    
+
+
+
+    
+
+    <section class="news-section">
+        <div class="offers-top">
+            <div class="offers-txt"><h2>სიახლე</h2></div>
+            <div class="offers-btns">
+                <button>მაჩვენე ყველა</button>
+                <div class="slider-btns">
+                    <button> < </button>
+                    <button>></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="news-section-sec-div">
+            <div class="news">
+                <div>
+                    <img src="./src/dochanashvili.png" alt="კაცი რომელსაც ლიტერატურა ძლიერ უყვარდა"/>
+
+                    <div class="overlay">
+                        <button>
+                            <i class="fa-solid fa-eye"></i>
+                        </button>
+
+                        <button>
+                            <i class="fa-solid fa-book"></i>
+                        </button>
+
+                        <button>
+                            <i class="fa-solid fa-book-open"></i>
+                        </button>
+                    </div>
+                </div>
+                <div>
+                    <h3>კაცი რომელსაც...</h3>
+                    <p>გურამ დოჩანაშვილი</p>
+                </div>
+                
+                <div>
+                    <div class="news-section-flex">
+                        <p class="price">45.00 ₾</p>
+                        <button><i class="fa-solid fa-bag-shopping shopping-bag"></i></button>
+                    </div>
+
+                </div>
+
+            </div>
+            <div class="news">
+                <div>
+                    <img src="./src/murakami.png" alt="კომანდორის მკვლელობა "/>
+
+                    <div class="overlay">
+                        <button>
+                            <i class="fa-solid fa-eye"></i>
+                        </button>
+
+                        <button>
+                            <i class="fa-solid fa-book"></i>
+                        </button>
+
+                        <button>
+                            <i class="fa-solid fa-book-open"></i>
+                        </button>
+                    </div>
+                </div>
+                <div>
+                    <h3>კომანდორის მკვ...</h3>
+                    <p>ჰარუკი მურაკამი</p>
+                </div>
+                
+                <div>
+                    <div class="news-section-flex">
+                        <p class="price">35.90 ₾</p>
+                        <button><i class="fa-solid fa-bag-shopping shopping-bag"></i></button>
+                    </div>
+
+                </div>
+
+            </div>
+            <div class="news">
+                <div>
+                    <img src="./src/sparqsi.jpg" alt="სასწაულების თვლა"/>
+
+                    <div class="overlay">
+                        <button>
+                            <i class="fa-solid fa-eye"></i>
+                        </button>
+
+                        <button>
+                            <i class="fa-solid fa-book"></i>
+                        </button>
+
+                        <button>
+                            <i class="fa-solid fa-book-open"></i>
+                        </button>
+                    </div>
+                </div>
+                <div>
+                    <h3>სასწაულების თვლა</h3>
+                    <p>ნიკოლას სპარქსი</p>
+                </div>
+                
+                <div>
+                    <div class="news-section-flex">
+                        <p class="price">45.00 ₾</p>
+                        <button><i class="fa-solid fa-bag-shopping shopping-bag"></i></button>
+                    </div>
+
+                </div>
+
+            </div>
+            <div class="news">
+                <div>
+                    <img src="./src/gotua.webp" alt="გმირთა ვარამი"/>
+
+                    <div class="overlay">
+                        <button>
+                            <i class="fa-solid fa-eye"></i>
+                        </button>
+
+                        <button>
+                            <i class="fa-solid fa-book"></i>
+                        </button>
+
+                        <button>
+                            <i class="fa-solid fa-book-open"></i>
+                        </button>
+                    </div>
+                </div>
+                <div>
+                    <h3>ლევან გოთუა 2ტ</h3>
+                    <p>ლევან გოთუა</p>
+                </div>
+                
+                <div>
+                    <div class="news-section-flex">
+                        <p class="price">25.00 ₾</p>
+                        <button><i class="fa-solid fa-bag-shopping shopping-bag"></i></button>
+                    </div>
+
+                </div>
+
+            </div>
+            <div class="news">
+                <div>
+                    <img src="./src/sibere.webp" alt="რატომ ვბერდებით"/>
+
+                    <div class="overlay">
+                        <button>
+                            <i class="fa-solid fa-eye"></i>
+                        </button>
+
+                        <button>
+                            <i class="fa-solid fa-book"></i>
+                        </button>
+
+                        <button>
+                            <i class="fa-solid fa-book-open"></i>
+                        </button>
+                    </div>
+                </div>
+                <div>
+                    <h3>რატომ ვბერდებით</h3>
+                    
+                </div>
+                
+                <div>
+                    <div class="news-section-flex">
+                        <p class="price">29.95 ₾</p>
+                        <button><i class="fa-solid fa-bag-shopping shopping-bag"></i></button>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="top-books-section">
+        <div class="offers-top">
+            <div class="offers-txt"><h2>TOP 20 გაყიდვადი წიგნი</h2></div>
+            <div class="offers-btns">
+                <button>მაჩვენე ყველა</button>
+                <div class="slider-btns">
+                    <button> < </button>
+                    <button>></button>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="top-books-div">
+            <h3 class="media-class">კუპატას თავგადასავალი</h3>
+            <div class="media-class kupata-flex">
+                
+                <div class="media-class kupata"><img src="./src/kupata.jpg" alt="კუპატას თავგადასავალი"/></div>
+
+                <div class="media-class media-book-decs">
+                    <p>გიორგი კეკელიძე</p>
+                    <div>
+                        <button><i class="fa-solid fa-bag-shopping shopping-bag"></i></button>
+                    </div>
+
+                </div>
+            </div>
+
+
+
+            <div class="top-book">
+                <div class="kupata">
+                    <div><img src="./src/kupata.jpg" alt="კუპატას თავგადასავალი"/></div>
+                </div>
+
+                <div class="desc">
+                    <div>
+                        <h3>კუპატას თავგადასავალი</h3>
+                        <p>გიორგი კეკელიძე</p>
+                    </div>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                        <p>(1 შეფასება)</p>
+                    </div>
+                    <div>
+                         <p class="price">14.95 <span>₾</span></p>
+                    </div>
+                    <div class="btn-flex">
+                        <button>
+                            <i class="fa-solid fa-bag-shopping shopping"></i> 
+                            <p>დამატება</p>
+                        </button>
+                        <i class="fa-solid fa-book shopping-bag"></i>
+                        <i class="fa-solid fa-book-open shopping-bag"></i>
+                    </div>
+
+                </div>
+
+                <div class="quantity">1</div>
+            </div>
+            <div class="top-book">
+                <div class="kupata">
+                    <div><img src="./src/nindza.jpg" alt="აბა,გინდა იყო ნინძა?"/></div>
+                </div>
+
+                <div class="desc">
+                    <div>
+                        <h3>აბა,გინდა იყო ნინძა?</h3>
+                        <p>ირინა ტორონჯაძე</p>
+                    </div>
+                    <div class="stars">
+                        <i class="fa-regular fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                        <p>(0 შეფასება)</p>
+                    </div>
+                    <div>
+                         <p class="price">9.95 <span>₾</span></p>
+                    </div>
+                    <div class="btn-flex">
+                        <button>
+                            <i class="fa-solid fa-bag-shopping shopping"></i> 
+                            <p>დამატება</p>
+                        </button>
+                        <i class="fa-solid fa-book shopping-bag"></i>
+                        <i class="fa-solid fa-book-open shopping-bag"></i>
+                    </div>
+
+                </div>
+
+                <div class="quantity">2</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bookshelf">
+        <div class="bookshelf-author">
+            <img  src="./src/fredrik.jpg" alt="fredrik"/>
+        </div>
+        <div class="author-desc">
+            <h2>ფრედრიკ ბაკმანი</h2>
+            <p>შვედი მწერალი და ბლოგერი. ახალგაზრდობაში ღვთისმეტყველებას სწავლობდა, მაგრამ მიატოვა და სატვირთოს მძღოლობა არჩია, მერე ჟურნალისტობა. 2016 წელს დასახელდა წლის ავტორად.</p>
+            <button type="button">იხილეთ მეტი </button>
+        </div>
+        <img src="./src/bookshelf.png" alt="bookshelf" class="bookshelf-img">
+    </section>
+
+    <footer>
+        <div class="footer-logo">
+            <img src="./src/biblusi.png" alt="logo">
+        </div>
+        <div class="footer-item">
+            <h2>ჩვენ შესახებ</h2>
+            <button><i class="fa-solid fa-plus"></i></button>
+        </div>
+        <div class="footer-item">
+            <h2>საიტის წესები</h2>
+            <button><i class="fa-solid fa-plus"></i></button>
+        </div>
+        <div class="footer-item">
+            <h2>კონტაქტი</h2>
+            <button><i class="fa-solid fa-plus"></i></button>
+        </div>
+        <div class="subscribe">
+            <h2>გამოიწერე</h2>
+            <p>გამოიწერე სიახლეები ან გამოგვყევი სოციალურ ქსელებში</p>
+            <form class="subscribe-form">
+                <input type="email" placeholder="ელფოსტა" />
+                <button type="submit">›</button>
+            </form>
+
+        </div>
+        <div class="contact">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#"><i class="fa-brands fa-soundcloud"></i></a>
+        </div>
+
+    </footer>
 </main>
 </body>
 </html>
