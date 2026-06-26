@@ -502,8 +502,8 @@ section{
 
 .news-section-sec-div {
     display: flex;
-    justify-content: center;
-    gap: 15px;
+    justify-content: space-around;
+    gap:10px;
 }
 
 .news > div:last-child{
