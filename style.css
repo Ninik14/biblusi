@@ -586,7 +586,7 @@ section{
     color: rgb(166, 162, 162);
 }
 
-.btn-flex button {
+.btn-flex button:first-child {
     padding: 10px 25px;
     display: flex;
     align-items: center;
@@ -598,7 +598,7 @@ section{
     transition: 0.2s;
 }
 
-.btn-flex button:hover {
+.btn-flex button:first-child:hover {
     background-color: #d4933e;
 }
 
